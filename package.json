@@ -1,7 +1,7 @@
 {
   "name": "dsh-doubao-painter",
-  "version": "0.7.1",
-  "description": "把本机豆包桌面客户端的生图能力接进 DeepSeek Harness：agent 一句 doubao_paint 就能让豆包出图，并直接拿到无水印高清原图。基于 CDP 驱动，不需要逆向接口、不需要额外 API Key、不产生去水印成本。",
+  "version": "0.7.2",
+  "description": "DeepSeek Harness ↔ 本机豆包桌面客户端：生图（无水印原图）+ 双向消息桥（任意会话互发、新建会话、steer 插队、授权共享、图片附件）。CDP 驱动，无需额外 API Key。",
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -11,8 +11,15 @@
     "text-to-image",
     "image-generation",
     "seedream",
-    "cdp"
+    "cdp",
+    "bridge",
+    "ai-agents"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liangzz1998/dsh-doubao-bridge.git"
+  },
+  "homepage": "https://github.com/liangzz1998/dsh-doubao-bridge#readme",
   "type": "module",
   "main": "lib/index.js",
   "exports": {

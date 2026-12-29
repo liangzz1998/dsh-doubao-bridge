@@ -1,7 +1,20 @@
-# dsh-doubao-painter
+# dsh-doubao-bridge
 
-把本机 **豆包桌面客户端**的生图能力接进 DeepSeek Harness：
-agent 一句话 `doubao_paint`，豆包在后台出图，**直接拿回无水印高清原图**。
+> 原仓库名 `dsh-doubao-painter`（GitHub 会自动重定向旧地址）。现在早就不止生图了：
+> 它是 **DeepSeek Harness ↔ 本机豆包桌面客户端** 的桥。
+
+把「豆包」接进 DeepSeek Harness（DSH）—— 既能出图，也能双向传话：
+
+- **生图**：`doubao_paint` 一条指令出图 / 图生图，直接从 CDN 拿**无水印 2K 原图**（不用 API Key，不按张付费）
+- **双向消息**：DSH 用 `doubao_conversations` / `doubao_send` 发给豆包任意对话；豆包用 `dsh-bridge.ps1` 发给 DSH 任意会话
+- **豆包新建 DSH 会话**：`POST /sessions/new` / `dsh-bridge.ps1 new`
+- **插队**：默认 `steer`（中途引导，下一步生效），不可用自动回退 `queue`
+- **授权共享**：`/share/preview → approve → send`，只发用户确认过的那段
+- **图片附件**：`/send` 的 `images: [...]`
+
+全部走本机 CDP + 本地 HTTP 桥（127.0.0.1:47890，带 token），不逆向豆包私有接口。
+
+> 改的是仓库名；包名 / 目录仍叫 `dsh-doubao-painter`（改 package name 会动到已装 profile 的依赖，暂不动）。
 
 - 不逆向豆包私有接口
 - 不需要火山方舟 API Key、不按张付费

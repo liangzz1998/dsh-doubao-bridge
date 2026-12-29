@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.2 — 2026-12-29
+
+- GitHub 仓库更名：`dsh-doubao-painter` → `dsh-doubao-bridge`（包名 / 目录暂仍为 `dsh-doubao-painter`）
+- README / package.json 定位更新为「生图 + 双向桥」；GitHub description / topics 更新
+- 补记 f2e10c9（2026-12-28）：DSH → 豆包消息默认 Ctrl+Enter「引导」（steer），900ms 后草稿仍在则普通 Enter 兜底；生图流程保持普通 Enter
+
 ## 0.7.1 — 2026-12-24
 
 - 约定（用户确认）：豆包↔DSH 经桥互发消息**默认 steer**；steer 不可用（空闲 / 回合收尾 / `session/steer-unavailable`）自动退回 queue
