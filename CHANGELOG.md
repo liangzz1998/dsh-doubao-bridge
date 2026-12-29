@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.4 — 2026-12-29
+
+- 清理 sendToConversation 合并后冗余的外层兜底（submit({steer:true}) 已自带确认清空 / 发送键兜底 / reload 抛错）；删除不再使用的 composerDraftLength()。行为不变，只是少一层重复检查和 1.5s 等待。
+
 ## 0.7.3 — 2026-12-29（合并 PR #3 by @BBleae）
 
 ### 修复（适配 2026-11 新版豆包客户端）
