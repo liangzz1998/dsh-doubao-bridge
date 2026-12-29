@@ -1,7 +1,7 @@
 {
   "name": "dsh-doubao-painter",
-  "version": "0.7.2",
-  "description": "DeepSeek Harness ↔ 本机豆包桌面客户端：生图（无水印原图）+ 双向消息桥（任意会话互发、新建会话、steer 插队、授权共享、图片附件）。CDP 驱动，无需额外 API Key。",
+  "version": "0.7.3",
+  "description": "DeepSeek Harness ↔ 本机豆包桌面客户端：生图（2K 原图；新版可能带豆包水印）+ 双向消息桥（任意会话互发、新建会话、steer 插队、授权共享、图片附件）。CDP 驱动，无需额外 API Key。",
   "keywords": [
     "dsh",
     "dsh-plugin",
